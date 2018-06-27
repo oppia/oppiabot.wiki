@@ -1,4 +1,5 @@
 * [README](https://github.com/oppia/oppiabot/blob/master/README.md#oppiabot)
 * [Testing the oppiabot](https://github.com/oppia/oppiabot/wiki/Testing-the-oppiabot)
-    * [Automated Tests]()
-    * [Manual Tests Matrix]()
+    * [Automated Tests](https://github.com/oppia/oppiabot/wiki/Automated-Tests)
+    * [Manual Tests Matrix](https://github.com/oppia/oppiabot/wiki/Manual-Tests-Matrix)
+* [Deploying your instance](https://github.com/oppia/oppiabot/wiki/Deploying-your-own-instance-of-the-oppiabot)
