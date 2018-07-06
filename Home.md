@@ -25,9 +25,11 @@ Here is the full list of what Oppiabot does:
 
 3. **Detects whether a pull request is stale**
      * **Trigger**: This check is scheduled to run once in an hour.
-     * **Action**: Checks whether an open pull request has become stale. A pull request is considered stale if it has not been updated for 7 days. Any change to a pull request is considered an update, including comments, changing labels, applying or removing milestones, or pushing commits.  
+     * **Action**: Checks whether an open pull request has become stale. A pull request is considered stale if it has not been updated for 10 days. Any change to a pull request is considered an update, including comments, changing labels, applying or removing milestones, or pushing commits.  
 If the bot finds any open stale pull request following the above criteria, it puts up a "stale" label and pings the pull request thread with the following:  
-         > This pull request has been automatically marked as stale because it has not had recent activity. It will be closed in 7 days if no further activity occurs. Please let us know if you are currently working on this PR or have any issues. Thank you for your contributions.    
+         > Hi @author, I'm going to mark this PR as stale because it hasn't had any updates for 10 days.
+  If no further activity occurs within **7 days**, it will be automatically closed so that others can take up the issue.  
+         >If you don't want this PR to be deleted, please make a follow-up commit within **7 days** (and submit it for review, if applicable). Thanks!    
 
          As soon as the pull request is updated, the bot automatically removes the "stale" label.  
 If the pull request is not updated within 7 days of it being marked as stale, the bot automatically closes it.  
