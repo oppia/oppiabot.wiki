@@ -29,8 +29,9 @@ Here is the full list of what Oppiabot does:
 If the bot finds any open stale pull request following the above criteria, it puts up a "stale" label and pings the pull request thread with the following:  
          > Hi @author, I'm going to mark this PR as stale because it hasn't had any updates for 10 days.
   If no further activity occurs within **7 days**, it will be automatically closed so that others can take up the issue.  
-         >If you don't want this PR to be deleted, please make a follow-up commit within **7 days** (and submit it for review, if applicable). Thanks!    
+         >If you are still working on this PR, please make a follow-up commit within **7 days** (and submit it for review, if applicable). Please also let us know if you are stuck so we can help you!   
 
+         (Here, @author is a special keyword and is automatically replaced by the bot, with the actual author of the pull request).  
          As soon as the pull request is updated, the bot automatically removes the "stale" label.  
 If the pull request is not updated within 7 days of it being marked as stale, the bot automatically closes it.  
  
