@@ -1,4 +1,4 @@
-* [README](https://github.com/oppia/oppiabot/blob/master/README.md#oppiabot)
+* [README with installation instructions](https://github.com/oppia/oppiabot/blob/master/README.md#oppiabot)
 * [Testing the oppiabot](https://github.com/oppia/oppiabot/wiki/Testing-the-oppiabot)
     * [Important Note for Reviewers](https://github.com/oppia/oppiabot/wiki/Testing-the-oppiabot#important-note-for-reviewers)
     * [Automated Tests](https://github.com/oppia/oppiabot/wiki/Automated-Tests)
