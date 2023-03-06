@@ -15,6 +15,8 @@ The directory structure for tests is as follows:
 
 ***
 
-A quick introduction on how to write tests using jasmine can be found [here](https://jasmine.github.io/2.0/introduction.html).
+A quick introduction on how to write tests using jasmine can be found [here](https://jasmine.github.io/pages/docs_home.html).
 
+***
 
+This project achives almost full coverage, you need to make sure that your tests are comprehensive and cover all lines and branches. In order to understand the output of the test coverage this [StackOverflow answer](https://stackoverflow.com/a/36697606) might be helpful. 
