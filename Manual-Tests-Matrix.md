@@ -8,7 +8,7 @@ The matrix is listed below:
 
 1. Merge Conflict Check:
    - **Test Case 1**: The bot should put up `PR: don't merge - HAS MERGE CONFLICTS` label and post a comment on all open pull requests having merge conflicts.
-     * Create at least 15 to 20 pull requests with deliberate merge conflicts on your test repository before installing the bot.
+     * Create at least 4 to 6 pull requests with deliberate merge conflicts on your test repository before installing the bot.
      * Install _your version_ of the bot on the test repository.
      * This installation will trigger the merge conflict check and **the bot should put up `PR: don't merge - HAS MERGE CONFLICTS` label and post a comment** `Hi @<PR-Author>. The latest commit in this PR has resulted in a merge conflict. Please follow this link if you need help to resolve the conflict. Thanks!` on _all_ pull requests having merge conflicts.**
   
