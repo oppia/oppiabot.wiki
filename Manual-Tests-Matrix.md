@@ -5,18 +5,8 @@ To prevent any kind of regressions from ending up in production, we follow a man
 **Heads up**: All these tests need to be performed by setting up your own version of the oppiabot on a server (preferably Heroku). Refer to [this](https://github.com/oppia/oppiabot/wiki/Deploying-your-own-instance-of-the-oppiabot) page for further details.
 
 The matrix is listed below:  
-1. CLA Check:
-   - **Test Case 1**: The bot should put up `PR: don't merge - NEEDS CLA` label and a comment when a developer who has not signed the CLA opens a pull request.
-     * Install _your version_ of the bot on a test repository.
-     * Set the environment variable `SPREADSHEET_ID` to point to one of your own sample Google Sheets.
-     * Now open a pull request on the test repository from any branch. **The bot should put up `PR: don't merge - NEEDS CLA` label and a comment `Hi! @<PR-Author>. Welcome to Oppia! Please could you follow the instructions here to get started ? You'll need to do this before we can accept your PR. Thanks!` on the pull request, as soon as it is opened.**
-     
-   - **Test Case 2**: The bot should remove the label once the developer signs the pull request and comments on the PR thread post signing.
-     * Next, manually enter your GitHub username in the sample Google Sheet.
-     * Now ping the pull request thread with any message. The bot will check your GitHub username against the ones in the Sheet. If the username is found, it will remove the earlier added label. **In this case, since the name has already been added, the bot should remove the label post the comment.**
-     * Carry out the same process _simultaneously_ for atleast 4 to 5 pull requests. This step is necessary for load testing.
 
-2. Merge Conflict Check:
+1. Merge Conflict Check:
    - **Test Case 1**: The bot should put up `PR: don't merge - HAS MERGE CONFLICTS` label and post a comment on all open pull requests having merge conflicts.
      * Create at least 15 to 20 pull requests with deliberate merge conflicts on your test repository before installing the bot.
      * Install _your version_ of the bot on the test repository.
