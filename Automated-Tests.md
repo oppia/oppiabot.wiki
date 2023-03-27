@@ -1,5 +1,4 @@
-For automated testing, we use the [Jasmine framework](https://jasmine.github.io/). The tests are located under the directory `spec`. Since we need to mock the GitHub APIs locally via the tests, we require sample payloads. These are stored under `fixtures` directory as `json` files.  
-
+For automated testing, we use the [Jasmine framework](https://jasmine.github.io/). The tests are located under the directory `spec`. Since we need to mock the GitHub APIs locally via the tests, we require sample payloads. These are stored under `fixtures` directory as `json` files. You can see how are the sample payloads use for example in _[checkIssueLabelsSpec.js](https://github.com/oppia/oppiabot/blob/02f075d7008c1c25c5fa89aff18307e5ec8deb2f/spec/checkIssueLabelsSpec.js#L21)_
 ***
 
 The directory structure for tests is as follows:
