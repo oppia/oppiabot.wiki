@@ -1,4 +1,4 @@
-1. You need to check whether your changes should be done in GitHub Actions code (_actions_ folder) or in probot code (_lib_ folder), depending on where the existing code currently lies, if you need to create a new file do it using GitHub Actions.
+1. You need to check whether your changes should be done in GitHub Actions code (_actions_ folder) or in probot code (_lib_ folder), depending on where the existing code currently lies. If you need to create a new file, do it using GitHub Actions.
     
     1. If you need to do your changes to GitHub Actions code you can see [migration guide](https://github.com/oppia/oppiabot/wiki/Migrating-to-Github-Actions) and it might help you to do your changes.
     2. If you need to do your changes to probot you should first check whether you can also migrate the feature to GH Actions and if yes then follow the [migration guide](https://github.com/oppia/oppiabot/wiki/Migrating-to-Github-Actions).
