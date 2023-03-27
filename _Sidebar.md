@@ -5,3 +5,4 @@
     * [Automated Tests](https://github.com/oppia/oppiabot/wiki/Automated-Tests)
     * [Manual Tests Matrix](https://github.com/oppia/oppiabot/wiki/Manual-Tests-Matrix)
 * [Migrating to Github Actions](https://github.com/oppia/oppiabot/wiki/Migrating-to-Github-Actions)
+* [Deploying to Heroku](https://github.com/oppia/oppiabot/wiki/Deploying-to-Heroku)
