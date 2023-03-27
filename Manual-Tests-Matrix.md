@@ -2,7 +2,7 @@ To prevent any kind of regressions from ending up in production, we follow a man
 
 ***
 
-**Heads up**: All these tests need to be performed by setting up your own version of the oppiabot on a server (preferably Heroku). Refer to [this](https://github.com/oppia/oppiabot/wiki/Deploying-your-own-instance-of-the-oppiabot) page for further details.
+**Heads up**: All these tests need to be performed by setting up your own version of the oppiabot on your device. Refer to [README](https://github.com/oppia/oppiabot/blob/master/README.md#getting-started) page for further details.
 
 The matrix is listed below:  
 
